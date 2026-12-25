@@ -1,0 +1,10 @@
+{
+  "contracts": [
+    {
+      "name": "PepperStalldab0",
+      "args": {
+        "gd_": "${GOODDOLLAR}"
+      }
+    }
+  ]
+}
